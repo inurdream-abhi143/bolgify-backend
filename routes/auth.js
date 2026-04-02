@@ -3,7 +3,8 @@ import bcrypt from "bcrypt";
 import jwt from "jsonwebtoken";
 import User from "../models/user.js";
 import dotenv from "dotenv";
-import ActivityLog from "../models/ActivityLog.js";
+import ActivityLog from "../models/activityLog.js";
+// import ActivityLog from "../models/ActivityLog.js";
 
 const authRouter = express.Router();
 
